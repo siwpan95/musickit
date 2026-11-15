@@ -16,3 +16,10 @@
 
 # 测试
 pytest>=8.0
+
+# allin-repocheck-r6-fix (2026-11-15)
+py7zr
+rarfile
+
+# allin-r6-local-dep (2026-11-15)
+-e ./remix/tools
